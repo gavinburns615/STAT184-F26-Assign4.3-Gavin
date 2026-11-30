@@ -41,7 +41,7 @@ library(kableExtra) # For styling
 #| label: read_data
 
 # Load the Berkeley admissions data
-data <- read.csv("./berkeley_dataset.csv")
+data <- read.csv("./data/berkeley_dataset.csv")
 ```
 
 ```{r}
