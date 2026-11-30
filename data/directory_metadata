@@ -1,0 +1,1 @@
+This folder has a dataset that is mainly used for assignment 4.1 analyzing the 1973 Berkley admissions data between men and women. The dataset is named berkeley_dataset.csv which is used to create a pdf and visulalization through a quarto file which is found in the code folder. 
