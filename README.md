@@ -11,3 +11,7 @@ I used the dplyr package to summarize the data, tidyr to reorganize the data, gg
 After analyzing the data I found that admission rates had a big difference between men and women as a whole, but when comparing admission rates within each majors the results showed that there really was not a big difference between men and women admission rates.
 
 ![Total Applications by Major and Gender](images/applications_by_major_gender.png)
+
+## Contact
+
+Please send any inquiries to gasb5322@psu.edu. Thank you for your time!
